@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="智能垃圾分类存储机器人 - 融合语音交互、颜色识别与物联网技术">
+  <title>智能垃圾分类存储机器人 - 首页</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+<!-- ===== Header ===== -->
+<header>
+  <div class="container">
+    <a href="index.html" class="logo">
+      <span class="icon">♻</span>
+      <span>SmartBin</span>
+    </a>
+    <nav>
+      <a href="index.html" data-nav="home" class="active" data-i18n="nav_home">首页</a>
+      <a href="features.html" data-nav="features" data-i18n="nav_features">功能介绍</a>
+      <a href="about.html" data-nav="about" data-i18n="nav_about">关于我们</a>
+      <a href="contact.html" data-nav="contact" data-i18n="nav_contact">联系我们</a>
+      <div class="lang-switch">
+        <button data-lang="zh" class="active" onclick="switchLang('zh')">中</button>
+        <button data-lang="en" onclick="switchLang('en')">EN</button>
+      </div>
+    </nav>
+    <div class="nav-toggle" onclick="toggleMobileMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <canvas id="particle-canvas"></canvas>
+  <div class="container">
+    <div class="hero-content">
+      <h1>
+        <span data-i18n="hero_title">智能垃圾分类</span><br>
+        <span class="highlight" data-i18n="hero_title_highlight">存储机器人</span>
+      </h1>
+      <p data-i18n="hero_desc">
+        融合语音交互、颜色识别与物联网技术，实现垃圾自动分类存储。支持中英文界面、云端监控，让环保更智慧。
+      </p>
+      <div class="hero-buttons">
+        <a href="features.html" class="btn btn-primary" data-i18n="hero_btn_learn">了解更多</a>
+        <a href="contact.html" class="btn btn-outline" data-i18n="hero_btn_contact">联系我们</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="robot-card">
+        <div class="robot-card-inner">
+          <div class="robot-emoji">🤖</div>
+          <div class="robot-name">Smart Sorting Robot</div>
+          <div class="robot-sub">AI-Powered</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Stats Strip ===== -->
+<section class="stats-strip">
+  <div class="container">
+    <div class="stat-item">
+      <div class="stat-number">98%</div>
+      <div class="stat-label" data-i18n="stat_accuracy">识别准确率</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">2</div>
+      <div class="stat-label" data-i18n="stat_modes">工作模式</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">10 cm</div>
+      <div class="stat-label" data-i18n="stat_distance">安全距离</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">24/7</div>
+      <div class="stat-label" data-i18n="stat_iot">IoT 实时监控</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Core Features ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 data-i18n="features_title">核心功能</h2>
+      <p data-i18n="features_subtitle">六大核心能力，打造全自动智能垃圾分类解决方案</p>
+      <div class="underline"></div>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fade-up">
+        <div class="feature-icon">🔊</div>
+        <h3 data-i18n="feat_voice_title">语音交互引导</h3>
+        <p data-i18n="feat_voice_desc">通过机器人内置音响系统，语音提示用户如何正确投放垃圾，支持中英文双语引导。</p>
+      </div>
+      <div class="feature-card fade-up delay-1">
+        <div class="feature-icon">🎨</div>
+        <h3 data-i18n="feat_color_title">颜色识别分类</h3>
+        <p data-i18n="feat_color_desc">搭载高精度颜色传感器，根据垃圾颜色判断类别，自动分类存储到对应容器。</p>
+      </div>
+      <div class="feature-card fade-up delay-2">
+        <div class="feature-icon">📟</div>
+        <h3 data-i18n="feat_lcd_title">LCD 屏幕显示</h3>
+        <p data-i18n="feat_lcd_desc">配备高清 LCD 显示屏，实时显示工作状态、进度和操作指引，让交互更直观。</p>
+      </div>
+      <div class="feature-card fade-up delay-1">
+        <div class="feature-icon">💡</div>
+        <h3 data-i18n="feat_led_title">LED 状态指示</h3>
+        <p data-i18n="feat_led_desc">多色 LED 指示灯反馈当前系统状态，绿色正常、黄色提示、红色告警一目了然。</p>
+      </div>
+      <div class="feature-card fade-up delay-2">
+        <div class="feature-icon">📡</div>
+        <h3 data-i18n="feat_iot_title">物联网远程监控</h3>
+        <p data-i18n="feat_iot_desc">基于 L610 通信模块，支持手机端实时查看垃圾桶状态，存储空间不足时自动上报物业中心。</p>
+      </div>
+      <div class="feature-card fade-up delay-3">
+        <div class="feature-icon">🛡</div>
+        <h3 data-i18n="feat_safety_title">安全距离检测</h3>
+        <p data-i18n="feat_safety_desc">内置人体感应传感器，确保用户在场且与机器人保持至少 10cm 安全距离后启动工作。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== How It Works ===== -->
+<section class="section section-dark">
+  <div class="container">
+    <div class="section-header">
+      <h2 data-i18n="how_title">工作流程</h2>
+      <p data-i18n="how_subtitle">全自动运行，无需人工干预，四步完成垃圾智能分类</p>
+      <div class="underline"></div>
+    </div>
+    <div class="workflow">
+      <div class="workflow-step">
+        <div class="step-number">1</div>
+        <h4 data-i18n="how_step1_title">用户靠近</h4>
+        <p data-i18n="how_step1_desc">传感器检测用户在场，确认安全距离 ≥ 10cm</p>
+      </div>
+      <div class="workflow-step">
+        <div class="step-number">2</div>
+        <h4 data-i18n="how_step2_title">颜色识别</h4>
+        <p data-i18n="how_step2_desc">摄像头捕捉垃圾颜色，AI 算法自动分类</p>
+      </div>
+      <div class="workflow-step">
+        <div class="step-number">3</div>
+        <h4 data-i18n="how_step3_title">分类存储</h4>
+        <p data-i18n="how_step3_desc">舵机驱动仓门开启，垃圾投入对应容器</p>
+      </div>
+      <div class="workflow-step">
+        <div class="step-number">4</div>
+        <h4 data-i18n="how_step4_title">云端上报</h4>
+        <p data-i18n="how_step4_desc">IoT 模块实时同步状态，存储满时告警</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Working Modes ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 data-i18n="modes_title">工作模式</h2>
+      <p data-i18n="modes_subtitle">支持两种工作模式，满足不同场景需求</p>
+      <div class="underline"></div>
+    </div>
+    <div class="modes-grid">
+      <div class="mode-card">
+        <h3>🔵 <span data-i18n="mode_op_title">操作模式</span></h3>
+        <ul>
+          <li data-i18n="mode_op_item1">全自动垃圾分类存储</li>
+          <li data-i18n="mode_op_item2">语音交互引导用户操作</li>
+          <li data-i18n="mode_op_item3">LCD 屏幕实时显示工作进度</li>
+          <li data-i18n="mode_op_item4">LED 指示灯反馈系统状态</li>
+          <li data-i18n="mode_op_item5">IoT 模块上报数据到云端</li>
+          <li data-i18n="mode_op_item6">通过上位机设置初始参数</li>
+        </ul>
+      </div>
+      <div class="mode-card">
+        <h3>🔧 <span data-i18n="mode_mt_title">维护模式</span></h3>
+        <ul>
+          <li data-i18n="mode_mt_item1">系统自检与传感器校准</li>
+          <li data-i18n="mode_mt_item2">固件升级与参数调整</li>
+          <li data-i18n="mode_mt_item3">Android 上位机远程配置</li>
+          <li data-i18n="mode_mt_item4">垃圾容器手动清空</li>
+          <li data-i18n="mode_mt_item5">运行日志导出与分析</li>
+          <li data-i18n="mode_mt_item6">异常状态诊断与恢复</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Tech Specs ===== -->
+<section class="section section-dark">
+  <div class="container">
+    <div class="section-header">
+      <h2 data-i18n="specs_title">技术规格</h2>
+      <p data-i18n="specs_subtitle">详细技术参数一览</p>
+      <div class="underline"></div>
+    </div>
+    <table class="specs-table">
+      <tr><td data-i18n="spec_mcu">主控芯片</td><td>ESP32-S3 + STM32F407</td></tr>
+      <tr><td data-i18n="spec_sensor">颜色传感器</td><td>TCS34725 RGB 颜色传感器</td></tr>
+      <tr><td data-i18n="spec_display">显示屏</td><td>3.5" TFT LCD (480×320)</td></tr>
+      <tr><td data-i18n="spec_comm">通信模块</td><td>L610 Cat.1 4G 通信模组</td></tr>
+      <tr><td data-i18n="spec_power">供电方式</td><td>DC 12V / 可充电锂电池</td></tr>
+      <tr><td data-i18n="spec_distance">检测距离</td><td>超声波传感器，10cm–200cm 可调</td></tr>
+      <tr><td data-i18n="spec_app">上位机系统</td><td>Android 13 平板</td></tr>
+      <tr><td data-i18n="spec_led">LED 指示灯</td><td>RGB 三色 LED × 4</td></tr>
+      <tr><td data-i18n="spec_voice">语音模块</td><td>JQ8900-16P 语音播报模块</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- ===== Demo Video ===== -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <h2 data-i18n="video_title">演示视频</h2>
+      <p data-i18n="video_subtitle">观看机器人实际工作演示</p>
+      <div class="underline"></div>
+    </div>
+    <div class="video-placeholder" title="Demo Video">
+      <div class="play-icon">▶</div>
+      <div class="video-hint" data-i18n="video_hint">点击播放演示视频（可替换为实际视频文件）</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Gallery ===== -->
+<section class="section section-dark">
+  <div class="container">
+    <div class="section-header">
+      <h2 data-i18n="gallery_title">产品图集</h2>
+      <p data-i18n="gallery_subtitle">多角度展示机器人设计与结构</p>
+      <div class="underline"></div>
+    </div>
+    <div class="gallery">
+      <div class="gallery-item">📷<br><small>外观设计</small></div>
+      <div class="gallery-item">📷<br><small>内部结构</small></div>
+      <div class="gallery-item">📷<br><small>LCD 界面</small></div>
+      <div class="gallery-item">📷<br><small>传感器模块</small></div>
+      <div class="gallery-item">📷<br><small>IoT 模块</small></div>
+      <div class="gallery-item">📷<br><small>手机端界面</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section class="cta">
+  <div class="container">
+    <h2 data-i18n="cta_title">让垃圾分类更智能</h2>
+    <p data-i18n="cta_desc">智能垃圾分类存储机器人，以科技之力推动环保事业</p>
+    <a href="contact.html" class="btn btn-primary" data-i18n="cta_btn">立即咨询</a>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>SmartBin Tech</h4>
+        <p data-i18n="footer_desc">智能垃圾分类存储机器人 —— 融合 AI 视觉、语音交互与物联网技术，为智慧城市提供全自动垃圾分类解决方案。</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_links">快速链接</h4>
+        <a href="index.html" data-i18n="nav_home">首页</a>
+        <a href="features.html" data-i18n="nav_features">功能介绍</a>
+        <a href="about.html" data-i18n="nav_about">关于我们</a>
+        <a href="contact.html" data-i18n="nav_contact">联系我们</a>
+      </div>
+      <div class="footer-col">
+        <h4 data-i18n="footer_contact">联系方式</h4>
+        <p data-i18n="footer_email">邮箱：contact@smartbin-tech.com</p>
+        <p data-i18n="footer_phone">电话：+86 138-0000-0000</p>
+        <p data-i18n="footer_address">地址：广东省深圳市南山区科技园</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer_copy">© 2025 SmartBin Tech. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
